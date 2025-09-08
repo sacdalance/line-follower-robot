@@ -44,5 +44,6 @@ const int in3 = 8, in4 = 7, enb = 6;  // right motor
 ```
 2. Open the Arduino IDE 2.3.6.  
 3. Copy the code from the section below.
-5. Select **Arduino Nano** as the board, then upload the code.  
-6. Place the robot on the track and test (electric tape works).  
+5. Select **Arduino Nano** as the board, then upload the code.
+6. If uploading issues occur, go to **Tools > Processor** and select **ATmega328P (Old Bootloader)**.
+7. 7. Place the robot on the track and test (electric tape works).  
