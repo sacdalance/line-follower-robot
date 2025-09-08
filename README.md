@@ -35,8 +35,14 @@ The robot is designed to detect black lines on a white track (or vice versa), ma
 1. Assemble the hardware and connect components:  
    - Sensors → Arduino Nano digital pins  
    - Arduino → L298N Motor Driver inputs  
-   - L298N → Motors + Power Supply  
+   - L298N → Motors + Power Supply
+```cpp
+// Pin assignments
+const int l = 2, c = 3, r = 4;  // left, center, right
+const int ena = 11, in1 = 10, in2 = 9;  // left motor
+const int in3 = 8, in4 = 7, enb = 6;  // right motor
+```
 2. Open the Arduino IDE 2.3.6.  
-3. Copy the code from the section below.  
-4. Select **Arduino Nano** as the board, then upload the code.  
-5. Place the robot on the track and test (electric tape works).  
+3. Copy the code from the section below.
+5. Select **Arduino Nano** as the board, then upload the code.  
+6. Place the robot on the track and test (electric tape works).  
